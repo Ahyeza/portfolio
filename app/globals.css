@@ -1,0 +1,202 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+/* =========================
+   GLOBAL STYLES
+========================= */
+
+:root {
+  color-scheme: dark;
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 90px;
+}
+
+body {
+  background: #0b0b0f;
+  color: #ffffff;
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+::selection {
+  background: #8b5cf6;
+  color: #ffffff;
+}
+
+a {
+  text-decoration: none;
+}
+
+/* =========================
+   CUSTOM ANIMATIONS
+========================= */
+
+@keyframes fadeUp {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+@keyframes glow {
+  0%, 100% {
+    opacity: 0.4;
+  }
+
+  50% {
+    opacity: 0.8;
+  }
+}
+
+.animate-fade-up {
+  animation: fadeUp 0.9s ease-out both;
+}
+
+.animate-glow {
+  animation: glow 4s ease-in-out infinite;
+}
+
+/* =========================
+   SCROLLBAR
+========================= */
+
+::-webkit-scrollbar {
+  width: 8px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0b0b0f;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #6d28d9;
+  border-radius: 10px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #8b5cf6;
+}
+
+
+/* =========================
+   LIGHT MODE - SOFT VIOLET
+========================= */
+
+html[data-theme="light"] {
+  color-scheme: light;
+}
+
+html[data-theme="light"] body {
+  background: #f3effb;
+  color: #29213d;
+}
+
+html[data-theme="light"] main {
+  background: #f3effb;
+  color: #29213d;
+}
+
+/* Navigation */
+html[data-theme="light"] nav {
+  background: rgb(243 239 251 / 94%);
+  border-color: #ded4f0;
+}
+
+/* Section borders */
+html[data-theme="light"] section {
+  border-color: #ded4f0;
+}
+
+/* Alternate section backgrounds */
+html[data-theme="light"] #skills,
+html[data-theme="light"] #experience,
+html[data-theme="light"] #contact {
+  background: #ebe4f7;
+}
+
+/* Cards */
+html[data-theme="light"] [class~="bg-[#101016]"],
+html[data-theme="light"] [class~="bg-[#111116]"] {
+  background: #f8f5ff;
+}
+
+html[data-theme="light"] [class~="bg-white/[0.03]"] {
+  background: #f8f5ff;
+}
+
+/* Text colors */
+html[data-theme="light"] [class~="text-gray-300"] {
+  color: #514466;
+}
+
+html[data-theme="light"] [class~="text-gray-400"] {
+  color: #625574;
+}
+
+html[data-theme="light"] [class~="text-gray-500"] {
+  color: #796b8c;
+}
+
+/* Borders */
+html[data-theme="light"] [class~="border-white/10"],
+html[data-theme="light"] [class~="border-white/20"] {
+  border-color: #d9cdea;
+}
+
+/* Scrollbar */
+html[data-theme="light"] ::-webkit-scrollbar-track {
+  background: #ebe4f7;
+}
+/* Improve green status label visibility in light mode */
+html[data-theme="light"] [class~="text-green-300"] {
+  color: #15803d;
+}
+
+html[data-theme="light"] [class~="border-green-400/20"] {
+  border-color: rgb(21 128 61 / 25%);
+}
+
+html[data-theme="light"] [class~="bg-green-400/5"] {
+  background: rgb(21 128 61 / 8%);
+}
+/* =========================
+   SKILLS SECTION - LIGHT MODE
+========================= */
+
+/* Skills section heading */
+html[data-theme="light"] #skills h2,
+html[data-theme="light"] #skills h3 {
+  color: #29213d;
+}
+
+/* Skills description */
+html[data-theme="light"] #skills p {
+  color: #625574;
+}
+
+/* Skill category cards */
+html[data-theme="light"] #skills .rounded-2xl {
+  background: #f8f5ff;
+  border-color: #d9cdea;
+}
+
+/* Individual skill badges */
+html[data-theme="light"] #skills .rounded-full {
+  background: #e9e0f7;
+  border-color: #cdbce8;
+  color: #593b8c;
+}
+
+/* Card hover */
+html[data-theme="light"] #skills .rounded-2xl:hover {
+  border-color: #a78bfa;
+}
